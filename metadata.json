@@ -1,0 +1,6 @@
+{
+  "name": "Sentebang Data — Administrasi Kependudukan Desa",
+  "description": "Aplikasi web terintegrasi Google Sheets untuk mengelola data penduduk desa, input manual dan pindai foto KTP/KK otomatis, dashboard statistik, laporan PDF, ekspor data, serta surat menyurat desa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
